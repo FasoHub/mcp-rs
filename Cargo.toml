@@ -1,0 +1,15 @@
+[package]
+name = "fasohub-mcp"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Model Context Protocol server, tools, resources, and prompts ported from laravel/mcp for Laravel Rust."
+repository = "https://github.com/FasoHub/mcp-rs"
+homepage = "https://github.com/FasoHub/ecosystem"
+keywords = ["laravel", "mcp", "ai", "protocol", "fasohub"]
+categories = ["web-programming"]
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
